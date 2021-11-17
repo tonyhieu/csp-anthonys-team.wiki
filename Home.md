@@ -1,1 +1,3 @@
-Welcome to the csp-anthonys-harem wiki!
+Welcome to the Anthony's Harem wiki! Here, you will find a variety of pages that range from listing out work policies to documentation on the development of certain pages. Below is a list of all pages:
+
+- [Work Documentation](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Work-Documentation)
