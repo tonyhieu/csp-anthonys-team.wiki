@@ -4,6 +4,6 @@
 ### 2. When merging make sure to check in with others in order to merge the right pieces of code
 - Merging blindly without looking at what you are merging can lead to code overlap or old, non-working code entering back into the main system.
 ### 3. Bug Fixes
-- Try to work on and commit bug fixes asap.
+- Try to work on and commit bug fixes asap. Bug Fixes should be the first thing worked on no matter what.
 ### 4. Branching
 - If you branch and want to combine back with the main repository, ask for a pull request so we can confirm your changes and make sure everything is functioning. 
