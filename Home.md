@@ -2,3 +2,4 @@ Welcome to the Anthony's Harem wiki! Here, you will find a variety of pages that
 
 - [Work Policy](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Work-Policy)
 - [Contributing Guidelines](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Contributing-Guidlines)
+- [Deployment Plan](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Deployment-Plan)
