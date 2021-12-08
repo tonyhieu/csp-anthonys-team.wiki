@@ -1,4 +1,4 @@
-## Deadlines:
+## Deadlines
 
 ### December 10
 Come up with idea for create task, post it here
