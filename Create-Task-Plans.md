@@ -3,7 +3,7 @@
 ### December 10
 Come up with idea for create task, post it here
 
-- Ethan:
+- Ethan: I will probably use scratch because I have a lot of experience with it. I think I will make a kind of game that involves all the different topics necessary for the create task, maybe a pong game or a galaga type game. 
 - Isaac:
 - Erik:
 - Anthony:
