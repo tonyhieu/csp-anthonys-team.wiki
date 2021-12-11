@@ -4,7 +4,7 @@
 Come up with idea for create task, post it here
 
 - Ethan: I will probably use scratch because I have a lot of experience with it. I think I will make a kind of game that involves all the different topics necessary for the create task, maybe a pong game or a galaga type game. 
-- Isaac:
+- Isaac: I will create a game of connect four that will give you the win once you have 4 pieces connected together in a straight line. This being vertical, horizontal, or diagonal. The program will examine the board each round to determine if someone has won or not alternating the turns between the 2 players.
 - Erik:
 - Anthony: I will create a calculator that will calculate your test scores and give the average. For selection, it will find the lowest test score and drop it. The program will iterate through a list of given scores in order to average it out.
 - Samuel:
