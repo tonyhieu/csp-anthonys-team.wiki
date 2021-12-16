@@ -10,7 +10,7 @@ Our website will be updated every Friday using these commands:
 3. sudo systemctl restart <service.name>
 
 # Nginx and Service config
-<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=1c2WaqxjqoVbuOjufEWwQehU3LZOwFYaf" style="width: 650px; max-width: 100%; height: auto"/>
+<a href="https://drive.google.com/uc?export=view&id=<1c2WaqxjqoVbuOjufEWwQehU3LZOwFYaf>"><img src="https://drive.google.com/uc?export=view&id=1c2WaqxjqoVbuOjufEWwQehU3LZOwFYaf" style="width: 650px; max-width: 100%; height: auto"/>
 
-<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=1VsPZ08UqIq7zFe6pOoRTOQ41Dcwu-3Gn" style="width: 650px; max-width: 100%; height: auto"/>
+<a href="https://drive.google.com/uc?export=view&id=<1VsPZ08UqIq7zFe6pOoRTOQ41Dcwu-3Gn>"><img src="https://drive.google.com/uc?export=view&id=1VsPZ08UqIq7zFe6pOoRTOQ41Dcwu-3Gn" style="width: 650px; max-width: 100%; height: auto"/>
 
