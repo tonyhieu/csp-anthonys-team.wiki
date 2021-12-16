@@ -9,4 +9,4 @@ Our website will be updated every Friday using these commands:
 2. git pull
 3. sudo systemctl restart <service.name>
 
-![image](https://drive.google.com/uc?export=view&id=1c2WaqxjqoVbuOjufEWwQehU3LZOwFYaf)
+<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=1c2WaqxjqoVbuOjufEWwQehU3LZOwFYaf" style="width: 650px; max-width: 100%; height: auto"/>
