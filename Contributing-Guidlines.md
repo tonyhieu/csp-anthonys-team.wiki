@@ -8,6 +8,7 @@
 - Try to work on and commit bug fixes asap
 - Bug Fixes should be the first thing worked on no matter what.
 ### 4. Branching
+- If you want to branch 
 - If you branch and want to combine back with the main repository, ask for a pull request so we can confirm your changes and make sure everything is functioning. 
 ### 5. Ignored Files
 - Certain files will be ignored when you commit by our .gitignore.
