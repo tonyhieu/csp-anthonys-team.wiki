@@ -8,7 +8,7 @@
 - Try to work on and commit bug fixes asap
 - Bug Fixes should be the first thing worked on no matter what.
 ### 4. Branching
-- If you want to branch 
+- If you want to branch go to the main repository and in the top left there is a button called main. Click that and type in the name you want your branch to have. After that underneath their is a button called create new branch and click that and you have created your new branch.
 - If you branch and want to combine back with the main repository, ask for a pull request so we can confirm your changes and make sure everything is functioning. 
 ### 5. Ignored Files
 - Certain files will be ignored when you commit by our .gitignore.
