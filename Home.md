@@ -5,3 +5,4 @@ Welcome to the Anthony's Harem wiki! Here, you will find a variety of pages that
 - [Deployment Plan](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Deployment-Plan)
 - [Create Task](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Create-Task-Plans)
 - [Release Day Policies](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Release-Date-Policies)
+- [Vocab Page](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Vocab-Page)
