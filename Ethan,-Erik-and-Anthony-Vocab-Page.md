@@ -4,9 +4,9 @@ HTTP - Hypertext Transfer Protocol(HTTP) is the protocol which allows for the us
 
 GET -e
 
-POST - er
+POST - e
 
-Crud - e
+Crud - er
 
 API/Library - er
 
