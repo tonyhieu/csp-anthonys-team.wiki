@@ -1,30 +1,30 @@
-Binary/Hexadecimal - 
+Binary/Hexadecimal - e
 
-HTTP - e
+HTTP - er
 
-GET -er
+GET -e
 
-POST - s
+POST - er
 
 Crud - e
 
 API/Library - er
 
-Method - s
+Method - e
 
-Data/Procedural Abstraction - e
+Data/Procedural Abstraction - er
 
-Sort - er
+Sort - e
 
-Search-Linear/Binary - s
+Search-Linear/Binary - er
 
 Blueprints -e
 
 Metadata - er
  
-Computer Networking -s
+Computer Networking -e
 
-Class - e
+Class - er
 
-Attributes - er
+Attributes - e
 
