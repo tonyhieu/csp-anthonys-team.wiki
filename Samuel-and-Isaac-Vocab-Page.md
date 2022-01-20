@@ -10,6 +10,7 @@ $bottom-gradient-color-light: #fbf4b5;
 
 2. **Bit** - Bits are binary digits, the smallest unit of data in computing. A bit can either be a 1 or a 0, representing on or off.
 * ```at_school = True``` The digit is either True (1) or False (0)
+
 3. **Byte** - Bytes are strings of 8 bits each. These are the smallest usable units for computer storage.
 ![](https://www.researchgate.net/profile/Ozlem-Akinci-Sozer/publication/309168674/figure/fig2/AS:613447184162844@1523268614702/An-example-of-the-kind-of-byte.png)
 
@@ -48,9 +49,68 @@ def login():
 8. **CRUD** - CRUD stands for create, read, update, delete. CRUD is used for things that store information, such as databases.
 ![](https://s33046.pcdn.co/wp-content/uploads/2018/12/word-image-228.png)
 
-9. **API/Library** - API stands for "application programming interface", which allows communication between applications. Libraries are collections of many 10. things that can be used in coding, such as files, scripts, functions, etc. APIs can be used to pull data from things like libraries. 
+9. **API/Library** - API stands for "application programming interface", which allows communication between applications. Libraries are collections of many things that can be used in coding, such as files, scripts, functions, etc. APIs can be used to pull data from things like libraries. 
+```@isaac_bp.route("/")
+def isaac_index():
+
+    url = "https://na1.api.riotgames.com/lol/platform/v3/champion-rotations"
+
+    headers = {
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.93 Safari/537.36",
+                "Accept-Language": "en-US,en;q=0.9",
+                "Accept-Charset": "application/x-www-form-urlencoded; charset=UTF-8",
+                "Origin": "https://developer.riotgames.com",
+                "X-Riot-Token": "RGAPI-3b547dc9-429a-4977-9258-252aad4c3d5a"
+            }
+
+    response = requests.request("GET", url, headers=headers)
+
+    print(response.text)
+    output = json.loads(response.text)
+    return render_template("isaacIndex.html", lol=output)
+```
+
+10. **Attribute** - Is a portion of the code that can be set to different values making it change some characteristics and components of the program whether it be its look, or how the program runs.
+![](https://user.oc-static.com/upload/2018/12/19/15452208786759_Capture%20d%E2%80%99e%CC%81cran%202018-12-19%20a%CC%80%2013.01.02.png)
+
 11. **Method** - Methods are similar to functions, but can only be called by an object. Methods allow objects to do specific functions.
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-b1qbagXJYNRIjoJRbeUN7V9UEnyVUnenajLQhtmnmBRx-dnqCfMxearjWOndwpgpuNI&usqp=CAU)
+
 12. **Object** - Objects are things that represent something and are referenced, which contain certain values. These can be variables, variables, or data structures.
+```isaac_bp = Blueprint('isaac', __name__,
+                       url_prefix='/isaac',
+                       template_folder='templates',
+```
+
 13. **Procedures/Functions** - Procedures are parts of code that do a certain function. They are essentially instructions for the computer to do whatever the program was meant to do. Functions are similar to procedures but are used to return outputs from certain inputs.
+```@app.route("/update/<id>", methods=["GET", "POST"])
+def update(id):
+    game = Games.query.filter_by(gameID=id).first()
+    if request.method != "POST":
+        return render_template("update_database.html", game=game, id=id)
+
+    new_title = game.title
+    new_author = game.author
+    new_embed = game.embed
+
+    if request.form["title"] is not None:
+        new_title = request.form["title"]
+    if request.form["author"] is not None:
+        new_author = request.form["author"]
+    if request.form["embed"] is not None:
+        new_embed = request.form["embed"]
+
+    try:
+        game.update(title=new_title, author=new_author, embed=new_embed)
+    except:
+        return render_template("404.html", error_message="Something went wrong with updating your game.")
+
+    return redirect("/games_database")
+```
+
 14. **Data/procedural Abstraction** - Abstraction is separating what is shown and the actual data/details. This entails heavily simplifying what is shown compared to what is really going on behind the scenes. For example, this would be like running a program and using it without understanding or needing to understand the code being used.
+![](https://miro.medium.com/max/728/1*IdZcSRFX9EkccyBPz09gmA.jpeg)
+
 15. **Blueprints** - Blueprints can be a plan of the software that is being made. It can also be a template for creating applications.
+![](https://uploads.gravitatedesign.com/legacy/blueprint_for_coding.jpg)
+
