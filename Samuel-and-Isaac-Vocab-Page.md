@@ -77,7 +77,8 @@ def isaac_index():
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-b1qbagXJYNRIjoJRbeUN7V9UEnyVUnenajLQhtmnmBRx-dnqCfMxearjWOndwpgpuNI&usqp=CAU)
 
 12. **Object** - Objects are things that represent something and are referenced, which contain certain values. These can be variables, variables, or data structures.
-```isaac_bp = Blueprint('isaac', __name__,
+```
+isaac_bp = Blueprint('isaac', __name__,
                        url_prefix='/isaac',
                        template_folder='templates',
 ```
