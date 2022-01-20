@@ -18,6 +18,9 @@ $bottom-gradient-color-light: #fbf4b5;
 ![](https://www.researchgate.net/profile/Ozlem-Akinci-Sozer/publication/309168674/figure/fig2/AS:613447184162844@1523268614702/An-example-of-the-kind-of-byte.png)
 
 
+2. ****Data, Data Abstraction****
+**Data/procedural Abstraction** - Abstraction is separating what is shown and the actual data/details. This entails heavily simplifying what is shown compared to what is really going on behind the scenes. For example, this would be like running a program and using it without understanding or needing to understand the code being used.
+![](https://miro.medium.com/max/728/1*IdZcSRFX9EkccyBPz09gmA.jpeg)
 
 **Lossless/Lossy Compression** - Both lossless and lossy compress files, causing lost data. But, lossless compresses less compared to lossy. Lossless is often used for text and images, while lossy is also used for images, but also with videos.
 
@@ -113,9 +116,6 @@ def update(id):
 
     return redirect("/games_database")
 ```
-
-**Data/procedural Abstraction** - Abstraction is separating what is shown and the actual data/details. This entails heavily simplifying what is shown compared to what is really going on behind the scenes. For example, this would be like running a program and using it without understanding or needing to understand the code being used.
-![](https://miro.medium.com/max/728/1*IdZcSRFX9EkccyBPz09gmA.jpeg)
 
 **Blueprints** - Blueprints can be a plan of the software that is being made. It can also be a template for creating applications.
 ![](https://uploads.gravitatedesign.com/legacy/blueprint_for_coding.jpg)
