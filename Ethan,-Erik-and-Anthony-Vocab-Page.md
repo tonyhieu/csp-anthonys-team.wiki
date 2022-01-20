@@ -5,13 +5,13 @@ Binary/Hexadecimal - Binary is 0s and 1s that are used to do things in computers
 
 HTTP - Hypertext Transfer Protocol(HTTP) is the protocol which allows for the users to interact with other web browsers by transferring data between clients and servers.
 
-GET - The GET method requests and receives data from a web server
+GET - The GET method requests and receives data from a web server. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/app.py#L120-L125)
 
-POST - The POST method requests that a web server accept the entity enclosed in the request message.
+POST - The POST method requests that a web server accept the entity enclosed in the request message. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/app.py#L133-L142)
 
-Crud - Create, read, update, and delete; used in databases for functionality
+Crud - Create, read, update, and delete; used for database access. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/db.py#L25-L59)
 
-API/Library - Application Programming Interface (API) is a procedure of functions in a library, or the place you store the functions, so you can call on them in other parts of your code.
+API/Library - Application Programming Interface (API) is a procedure of functions in a library, or the place you store the functions, so you can call on them in other parts of your code. [Link to creation of API](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/api/webapi.py) and [link to usage](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/app.py#L120-L125)
 
 Method - e
 
