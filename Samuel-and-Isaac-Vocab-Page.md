@@ -1,4 +1,4 @@
-1. ***Binary/Hexadecimal, Bit, Nibble, Byte***
+1. **Binary/Hexadecimal, Bit, Nibble, Byte**
 
 **Binary/Hexadecimal** - Binary is a base 2 system used by computers to represent data with 1's and 0's. Hexadecimal is a base 16 system that serves a similar purpose. It is often used for representing colors in hex format.
 ```$bg-color-light: #fff9d4;
@@ -14,18 +14,26 @@ $bottom-gradient-color-light: #fbf4b5;
 * ```at_school = True``` The digit is either True (1) or False (0)
 
 **Nibble** - A nibble is 4 bits or half a byte. This can also be represented as one hexadecimal digit.
+
 **Byte** - Bytes are strings of 8 bits each. These are the smallest usable units for computer storage.
 ![](https://www.researchgate.net/profile/Ozlem-Akinci-Sozer/publication/309168674/figure/fig2/AS:613447184162844@1523268614702/An-example-of-the-kind-of-byte.png)
 
 
-2. ****Data, Data Abstraction****
+2. **Data, Data Abstraction**
+**Data** - Data is info that's been converted into a binary form for computers.
+
 **Data/procedural Abstraction** - Abstraction is separating what is shown and the actual data/details. This entails heavily simplifying what is shown compared to what is really going on behind the scenes. For example, this would be like running a program and using it without understanding or needing to understand the code being used.
 ![](https://miro.medium.com/max/728/1*IdZcSRFX9EkccyBPz09gmA.jpeg)
 
-**Lossless/Lossy Compression** - Both lossless and lossy compress files, causing lost data. But, lossless compresses less compared to lossy. Lossless is often used for text and images, while lossy is also used for images, but also with videos.
+3. **Lossless/Lossy Compression** - Both lossless and lossy compress files, causing lost data. But, lossless compresses less compared to lossy. Lossless is often used for text and images, while lossy is also used for images, but also with videos.
 
 ![](https://vivadifferences.com/wp-content/uploads/2021/05/images-1.png)
 
+4. **Metadata** - Metadata is basically data about other data. This data about another piece of data would allow that data to be identified. For example, metadata for an ebook may include the author and the date published. 
+
+5. **Computer Network, Parallel/Distributed computing**
+
+**Computer Network** - A computer network is multiple computers connected to each other, while being able to communicate with each other.
 
 **HTTP** - HTTP stands for "HyperText Transfer Protocol", which is a protocol connecting web browsers and servers, sending things such as HTML pages to the user. 
 ![](https://miro.medium.com/max/689/1*4SEvcz6KvyaqOqBpJABTBg.png)
