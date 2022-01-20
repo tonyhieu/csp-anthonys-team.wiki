@@ -6,3 +6,4 @@ Welcome to the Anthony's Harem wiki! Here, you will find a variety of pages that
 - [Create Task](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Create-Task-Plans)
 - [Release Day Policies](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Release-Date-Policies)
 - [Ethan, Erik, Anthony Vocab](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Ethan,-Erik-and-Anthony-Vocab-Page)
+- [Samuel and Isaac Vocab](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Samuel-and-Isaac-Vocab-Page)
