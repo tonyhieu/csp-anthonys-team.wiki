@@ -13,7 +13,7 @@ GET - The GET method requests and receives data from a web server. [Link to code
 
 POST - The POST method requests that a web server accept the entity enclosed in the request message. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/app.py#L133-L142)
 
-TCP/IP - TCP stands for Transmission Control Protocol and is used in the 
+TCP/IP - TCP stands for Transmission Control Protocol and is used in the transfer of data online. IP stands for Internet Protocol and is used to designate addresses to systems which connect to the internet. Both TCP and IP work in tandem to ensure online data transfer runs smoothly.
 
 Crud - Create, read, update, and delete; used for database access. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/db.py#L25-L59)
 
@@ -23,17 +23,26 @@ Method - e
 
 Data/Procedural Abstraction - Data abstraction is where you separate the logistics of the data from how it is represented. Procedural abstraction is where you separate the logistics of an action taken from how it is implemented into the code.
 
-Sort - e
+Sort - A sort is an algorithm which sorts a list using a distinguishing factor. This could be alphabetical order, greatest to lowest, or something else. [Link to example of selection sort](https://github.com/Altoid0/FRQ-Site/blob/master/src/main/java/com/application/frq/Anthony/Sorts.java#L22-L38)
 
 Search-Linear/Binary - A linear search searches through a list to find a single part of that list. A binary search searches through a list to match your searched component by repeatedly halving the list until the location is narrowed down.
 
-Blueprints -e
+Blueprints - A set of files in a Flask application that contains a mini Flask app within it. A blueprint typically consists of a folder with its own template and app.py files, and it can be "registered" in the main Flask file in order to add it to the website. Blueprints are used for organization of pages. [Link to app.py blueprint file](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/anthony/anthony.py)
 
 Metadata - Metadata provides more information about other data to make the process easier as a whole.
  
-Computer Networking -e
+Computer Networking - Communication between computers; includes internet and direct data transfer. Routing redundancy is important in networking in order to ensure that one computer failure doesn't take down the whole network.
+
+Object Oriented Programming (OOP) - 
 
 Class - Class is the definition of a set of properties which provides the initial values for the code's behavior.
 
-Attributes - e
+Attributes - 
 
+Methods - 
+
+Object - 
+
+FETCH - 
+
+Async - 
