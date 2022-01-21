@@ -23,6 +23,8 @@ $bottom-gradient-color-light: #fbf4b5;
 
 **Data** - Data is info that's been converted into a binary form for computers.
 
+![](https://media.geeksforgeeks.org/wp-content/uploads/13-1.png)
+
 **Data Abstraction** - Data abstraction is separating what is shown on the outside and the internal data that isn't shown. The user will only see the most important information while hiding the background stuff.
 
 3. **Lossless/Lossy Compression** - Both lossless and lossy compress files, causing lost data. But, lossless compresses less compared to lossy. Lossless is often used for text and images, while lossy is also used for images, but also with videos.
@@ -31,11 +33,15 @@ $bottom-gradient-color-light: #fbf4b5;
 
 4. **Metadata** - Metadata is basically data about other data. This data about another piece of data would allow that data to be identified. For example, metadata for an ebook may include the author and the date published. 
 
+![](https://miro.medium.com/max/500/1*y3bST2DnCmDTQzD5YnamTw.png)
+
 5. **Computer Network, Parallel/Distributed computing**
 
 **Computer Network** - A computer network is multiple computers connected to each other while being able to communicate with each other.
 
 **Parallel/Distributed computing** - Parallel computing is when a bunch of smaller computations from a larger computation are being performed at the time. Distributed computing is connecting multiple computers and running these computers together as a single system.
+
+![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 
 6. **Protocol, TCP/IP, HTTP, GET, POST**
 
@@ -78,6 +84,8 @@ def login():
 
 **Import** - Import is bringing files from a different program and converting them to a file format that can be used in the program that the user is using.
 
+```import flask```
+
 8. **Web API, REST, FETCH, Async, Request, Response**
 **Web API** - API stands for "application programming interface", which allows communication between applications. APIs can be used to pull data from things like libraries. 
 
@@ -113,7 +121,11 @@ def isaac_index():
 
 9. **Blueprints** - Blueprints can be used to organize a Flask application. A blueprint has a group of templates, static templates, and py files. This allows large applications to be a lot more simplified and organized together. 
 
+![](https://uploads.gravitatedesign.com/legacy/blueprint_for_coding.jpg)
+
 10. **MVC** - MVC stands for "Model-View-Controller", which is often used for user interfaces and data. This is made to separate the display and the data, which would allow one to change without changing the other. The model focuses on data logic, the view focuses on bringing the info from the model to the user, and the controller changes the view when data changes.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/640px-MVC-Process.svg.png)
 
 11. **Code Sequence, Procedures/Functions, Procedural Abstraction**
 
@@ -172,6 +184,12 @@ isaac_bp = Blueprint('isaac', __name__,
 
 14. **Sort, Search-Linear/Binary**
 **Sort** - Sort is an operation that puts items into an order. With this, items are first inputted, then operations happen to sort these items, and finally, the sorted list is outputted. 
+
+```
+list = [10,2,7,3,5]
+sorted(list)
+```
+output = [2, 3, 5, 7, 10]
 
 **Search-Linear/Binary** - A linear search goes through a list/array in order before finding the specified item. Binary search finds an item in a list/array by splitting the list that may have the item into 2 over and over again until only one possible item is left.
 
