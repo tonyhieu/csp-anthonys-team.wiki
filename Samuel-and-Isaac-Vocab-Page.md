@@ -23,8 +23,7 @@ $bottom-gradient-color-light: #fbf4b5;
 
 **Data** - Data is info that's been converted into a binary form for computers.
 
-**Data/procedural Abstraction** - Abstraction is separating what is shown and the actual data/details. This entails heavily simplifying what is shown compared to what is really going on behind the scenes. For example, this would be like running a program and using it without understanding or needing to understand the code being used.
-![](https://miro.medium.com/max/728/1*IdZcSRFX9EkccyBPz09gmA.jpeg)
+**Data Abstraction** - Data abstraction is separating what is shown on the outside and the internal data that isn't shown. The user will only see the most important information while hiding the background stuff.
 
 3. **Lossless/Lossy Compression** - Both lossless and lossy compress files, causing lost data. But, lossless compresses less compared to lossy. Lossless is often used for text and images, while lossy is also used for images, but also with videos.
 
@@ -70,9 +69,6 @@ def login():
     else:
         return render_template('login.html')
 ```
-
-**CRUD** - CRUD stands for create, read, update, delete. CRUD is used for things that store information, such as databases.
-![](https://s33046.pcdn.co/wp-content/uploads/2018/12/word-image-228.png)
 
 7. **Library, Dependencies, Import**
 
@@ -149,7 +145,14 @@ def update(id):
     return redirect("/games_database")
 ```
 
-**Procedural Abstraction** - 
+**Procedural Abstraction** - This entails heavily simplifying what is shown compared to what is really going on behind the scenes. For example, this would be like running a program and using it without understanding or needing to understand the code being used or using variable parameters to do something.
+![](https://miro.medium.com/max/728/1*IdZcSRFX9EkccyBPz09gmA.jpeg)
+
+12. **OOP, Class, Attribute, Method, Object**
+
+**OOP** - This stands for "Object-Oriented Programming", which means that it revolves around objects instead of functions. These objects can contain data and/or code.  
+
+**Class** - A class is used to make one or more objects that are used in object-oriented programming. This allows objects to have specific variables or parameters instead of the whole program using them.
 
 **Attribute** - This is a portion of the code that can be set to different values making it change some characteristics and components of the program whether it be its look, or how the program runs.
 ![](https://user.oc-static.com/upload/2018/12/19/15452208786759_Capture%20d%E2%80%99e%CC%81cran%202018-12-19%20a%CC%80%2013.01.02.png)
@@ -164,6 +167,11 @@ isaac_bp = Blueprint('isaac', __name__,
                        template_folder='templates',
 ```
 
+13. **CRUD** - CRUD stands for create, read, update, delete. CRUD is used for things that store information, such as databases.
+![](https://s33046.pcdn.co/wp-content/uploads/2018/12/word-image-228.png)
 
+14. **Sort, Search-Linear/Binary**
+**Sort** - Sort is an operation that puts items into an order. With this, items are first inputted, then operations happen to sort these items, and finally, the sorted list is outputted. 
 
+**Search-Linear/Binary** - A linear search goes through a list/array in order before finding the specified item. Binary search finds an item in a list/array by splitting the list that may have the item into 2 over and over again until only one possible item is left.
 
