@@ -107,20 +107,21 @@ def isaac_index():
 
 **REST** - REST is an architectural style for making standards between computers, allowing easier communication.
 
-**FETCH** - 
+**FETCH** - FETCH is for getting data from somewhere to be used in the user's program.
 
-**Attribute** - Is a portion of the code that can be set to different values making it change some characteristics and components of the program whether it be its look, or how the program runs.
-![](https://user.oc-static.com/upload/2018/12/19/15452208786759_Capture%20d%E2%80%99e%CC%81cran%202018-12-19%20a%CC%80%2013.01.02.png)
+**Async** - Async programming is a type of parallel programming that allows a program to run outside of the main program/process.
 
-**Method** - Methods are similar to functions, but can only be called by an object. Methods allow objects to do specific functions.
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-b1qbagXJYNRIjoJRbeUN7V9UEnyVUnenajLQhtmnmBRx-dnqCfMxearjWOndwpgpuNI&usqp=CAU)
+**Request** - Requests are used for computers to communicate with each other, with one computer sending a request and the one receiving the request responding to it.
 
-**Object** - Objects are things that represent something and are referenced, which contain certain values. These can be variables, variables, or data structures.
-```
-isaac_bp = Blueprint('isaac', __name__,
-                       url_prefix='/isaac',
-                       template_folder='templates',
-```
+**Response** - Response is done in the second part of a request-response method, responding to the request sent by another computer.
+
+9. **Blueprints** - Blueprints can be used to organize a Flask application. A blueprint has a group of templates, static templates, and py files. This allows large applications to be a lot more simplified and organized together. 
+
+10. **MVC** - MVC stands for "Model-View-Controller", which is often used for user interfaces and data. This is made to separate the display and the data, which would allow one to change without changing the other. The model focuses on data logic, the view focuses on bringing the info from the model to the user, and the controller changes the view when data changes.
+
+11. **Code Sequence, Procedures/Functions, Procedural Abstraction**
+
+**Code Sequence** - Code sequence is performing a function with certain commands in a certain order. This allows functions with multiple steps to run correctly. 
 
 **Procedures/Functions** - Procedures are parts of code that do a certain function. They are essentially instructions for the computer to do whatever the program was meant to do. Functions are similar to procedures but are used to return outputs from certain inputs.
 ```@app.route("/update/<id>", methods=["GET", "POST"])
@@ -148,6 +149,21 @@ def update(id):
     return redirect("/games_database")
 ```
 
-**Blueprints** - Blueprints can be a plan of the software that is being made. It can also be a template for creating applications.
-![](https://uploads.gravitatedesign.com/legacy/blueprint_for_coding.jpg)
+**Procedural Abstraction** - 
+
+**Attribute** - This is a portion of the code that can be set to different values making it change some characteristics and components of the program whether it be its look, or how the program runs.
+![](https://user.oc-static.com/upload/2018/12/19/15452208786759_Capture%20d%E2%80%99e%CC%81cran%202018-12-19%20a%CC%80%2013.01.02.png)
+
+**Method** - Methods are similar to functions, but can only be called by an object. Methods allow objects to do specific functions.
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-b1qbagXJYNRIjoJRbeUN7V9UEnyVUnenajLQhtmnmBRx-dnqCfMxearjWOndwpgpuNI&usqp=CAU)
+
+**Object** - Objects are things that represent something and are referenced, which contain certain values. These can be variables, variables, or data structures.
+```
+isaac_bp = Blueprint('isaac', __name__,
+                       url_prefix='/isaac',
+                       template_folder='templates',
+```
+
+
+
 
