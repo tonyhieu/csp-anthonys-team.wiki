@@ -20,6 +20,7 @@ $bottom-gradient-color-light: #fbf4b5;
 
 
 2. **Data, Data Abstraction**
+
 **Data** - Data is info that's been converted into a binary form for computers.
 
 **Data/procedural Abstraction** - Abstraction is separating what is shown and the actual data/details. This entails heavily simplifying what is shown compared to what is really going on behind the scenes. For example, this would be like running a program and using it without understanding or needing to understand the code being used.
@@ -33,7 +34,15 @@ $bottom-gradient-color-light: #fbf4b5;
 
 5. **Computer Network, Parallel/Distributed computing**
 
-**Computer Network** - A computer network is multiple computers connected to each other, while being able to communicate with each other.
+**Computer Network** - A computer network is multiple computers connected to each other while being able to communicate with each other.
+
+**Parallel/Distributed computing** - Parallel computing is when a bunch of smaller computations from a larger computation are being performed at the time. Distributed computing is connecting multiple computers and running these computers together as a single system.
+
+6. **Protocol, TCP/IP, HTTP, GET, POST**
+
+**Protocol** - Protocols are rules that determine how multiple devices will communicate with sending and receiving data. This allows different devices to communicate despite possible differences between them.
+
+**TCP/IP** - TCP/IP stands for Transmission Control Protocol/Internet Protocol. This basically allows computers to communicate when they are far away from each other. TCP is used to make sure the info sent is secure. IP allows differentiating and identifying separate computers, devices, systems, etc.
 
 **HTTP** - HTTP stands for "HyperText Transfer Protocol", which is a protocol connecting web browsers and servers, sending things such as HTML pages to the user. 
 ![](https://miro.medium.com/max/689/1*4SEvcz6KvyaqOqBpJABTBg.png)
@@ -65,7 +74,17 @@ def login():
 **CRUD** - CRUD stands for create, read, update, delete. CRUD is used for things that store information, such as databases.
 ![](https://s33046.pcdn.co/wp-content/uploads/2018/12/word-image-228.png)
 
-**API/Library** - API stands for "application programming interface", which allows communication between applications. Libraries are collections of many things that can be used in coding, such as files, scripts, functions, etc. APIs can be used to pull data from things like libraries. 
+7. **Library, Dependencies, Import**
+
+**Library** -  Libraries are collections of many things that can be used in coding, such as files, scripts, functions, etc. 
+
+**Dependencies** - A dependency is when a program requires another one to run. So this means a program is basically relying on another for it to work.
+
+**Import** - Import is bringing files from a different program and converting them to a file format that can be used in the program that the user is using.
+
+8. **Web API, REST, FETCH, Async, Request, Response**
+**Web API** - API stands for "application programming interface", which allows communication between applications. APIs can be used to pull data from things like libraries. 
+
 ```@isaac_bp.route("/")
 def isaac_index():
 
@@ -85,6 +104,10 @@ def isaac_index():
     output = json.loads(response.text)
     return render_template("isaacIndex.html", lol=output)
 ```
+
+**REST** - REST is an architectural style for making standards between computers, allowing easier communication.
+
+**FETCH** - 
 
 **Attribute** - Is a portion of the code that can be set to different values making it change some characteristics and components of the program whether it be its look, or how the program runs.
 ![](https://user.oc-static.com/upload/2018/12/19/15452208786759_Capture%20d%E2%80%99e%CC%81cran%202018-12-19%20a%CC%80%2013.01.02.png)
