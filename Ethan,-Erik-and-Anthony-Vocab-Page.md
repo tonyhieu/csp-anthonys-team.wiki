@@ -3,6 +3,8 @@ Binary/Hexadecimal - Binary is 0s and 1s that are used to do things in computers
 - Byte: 8 bits, basic unit of data
 - Nibble: half of one byte; 4 bits 
 
+![Binary and Hexadecimal](https://i.pinimg.com/originals/fa/3f/8b/fa3f8b032f1df211cfa5a226b973f0e8.jpg)
+
 Data/Procedural Abstraction - Data abstraction is where you separate the logistics of the data from how it is represented. Procedural abstraction is where you separate the logistics of an action taken from how it is implemented into the code.
 
 Lossless vs. lossy compression - Lossless compression reduces all loss of data and is best used when you want to preserve the original data. Lossy compression loses some data but is much faster and uses less bandwidth than lossless; it is best used when you want speedy data transfer and when the data can lose some of its original makeup.
