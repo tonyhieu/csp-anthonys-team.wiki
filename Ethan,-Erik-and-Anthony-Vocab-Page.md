@@ -6,7 +6,6 @@ Binary/Hexadecimal - Binary is 0s and 1s that are used to do things in computers
 ![Binary and Hexadecimal](https://i.pinimg.com/originals/fa/3f/8b/fa3f8b032f1df211cfa5a226b973f0e8.jpg)
 
 Data/Procedural Abstraction - Data abstraction is where you separate the logistics of the data from how it is represented. Procedural abstraction is where you separate the logistics of an action taken from how it is implemented into the code.
-![Data Abstraction](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.tibco.com%2Freference-center%2Fdata-abstraction-layer&psig=AOvVaw10j4XzNA6_bJNSWbWBUvTc&ust=1643136711479000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCIiXrOqIy_UCFQAAAAAdAAAAABAD)
 
 Lossless vs. lossy compression - Lossless compression reduces all loss of data and is best used when you want to preserve the original data. Lossy compression loses some data but is much faster and uses less bandwidth than lossless; it is best used when you want speedy data transfer and when the data can lose some of its original makeup.
 
