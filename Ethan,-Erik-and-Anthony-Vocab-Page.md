@@ -11,13 +11,19 @@ Data/Procedural Abstraction - Data abstraction is where you separate the logisti
 
 Lossless vs. lossy compression - Lossless compression reduces all loss of data and is best used when you want to preserve the original data. Lossy compression loses some data but is much faster and uses less bandwidth than lossless; it is best used when you want speedy data transfer and when the data can lose some of its original makeup.
 
-![Lossless vs lossy compression](https://www.google.com/url?sa=i&url=https%3A%2F%2Fvivadifferences.com%2Fdifference-between-lossy-and-lossless-compression%2F&psig=AOvVaw0RuBkxHpPGigS-DzqyPlHV&ust=1643137991404000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMiBqZWMy_UCFQAAAAAdAAAAABAP)
+![Lossless vs lossy compression](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
 
 Metadata - Metadata provides more information about other data to make the process easier as a whole. Includes information about files like author, file type, date of creation, etc.
 
+![Metadata](https://static.wixstatic.com/media/21a510_d68674efd9d940e78485d7359045f509~mv2.jpg/v1/fill/w_1000,h_618,al_c,q_90,usm_0.66_1.00_0.01/21a510_d68674efd9d940e78485d7359045f509~mv2.jpg)
+
 Computer Networking - Communication between computers; includes internet and direct data transfer. Routing redundancy is important in networking in order to ensure that one computer failure doesn't take down the whole network.
 
+![Computer Networking](https://www.guru99.com/images/1/090719_0446_BasicsofCom1.png)
+
 Parallel vs. Distributed Computing - Parallel computing is where multiple computers are given different tasks to perform because the tasks are more efficient to run when spread out. Distributed computing is where multiple computers are given the same task to perform in order to speed up its completion.
+
+![Parallel vs distributed computing](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 
 Protocol - Instructions to do when something happens.
 
