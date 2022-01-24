@@ -27,9 +27,15 @@ Parallel vs. Distributed Computing - Parallel computing is where multiple comput
 
 Protocol - Instructions to do when something happens.
 
+![Protocol](https://cdn.kastatic.org/ka-perseus-images/6a0cd3a5b7e709c2f637c959ba98705ad21e4e3c.svg)
+
 TCP/IP - TCP stands for Transmission Control Protocol and is used in the transfer of data online. IP stands for Internet Protocol and is used to designate addresses to systems which connect to the internet. Both TCP and IP work in tandem to ensure online data transfer runs smoothly.
 
+![TCP/IP](https://www.dnsstuff.com/wp-content/uploads/2020/07/four-layers-TCP-IP.png)
+
 HTTP - Hypertext Transfer Protocol(HTTP) is the protocol that allows for the users to interact with other web browsers by transferring data between clients and servers.
+
+![HTTP](https://www.ionos.com/digitalguide/fileadmin/DigitalGuide/Screenshots_2020/diagram-of-http-communication-process.png)
 
 GET - The GET method requests and receives data from a web server. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/app.py#L120-L125)
 
