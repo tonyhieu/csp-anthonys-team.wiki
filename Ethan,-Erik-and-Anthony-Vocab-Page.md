@@ -43,9 +43,13 @@ POST - The POST method requests that a web server accept the entity enclosed in 
 
 API/Library - Application Programming Interface (API) is a procedure of functions in a library, or the place you store the functions, so you can call on them in other parts of your code. [Link to creation of API](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/api/webapi.py) and [link to usage](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/app.py#L120-L125)
 
-Dependencies - When a program requires another program to run/work. 
+Dependencies - When a program requires another program to run/work.
 
-Import - Imports files from another program to use in another program. EX Flask. 
+![Dependencies](https://www.prince2.com/blog/wp-content/uploads/2019/05/xproject-dependencies-flowcharts.jpg.pagespeed.ic.NhIr7uedka.jpg)
+
+Import - Imports files from another program to use in another program. EX Flask.
+
+![Import](https://files.slack.com/files-pri/TUDAF53UJ-F030BL60X5X/image.png)
 
 MVC - Model, view, and control. MVC is a way to organize a project; the model of a project includes databases and any backend/algorithmic processes, the view is the frontend and is what is displayed to the user, and the control connects the model to the view, allowing the frontend to access and interact with the backend. [Model folder](https://github.com/tonyhieu/csp-anthonys-harem/tree/main/model), [view (templates) folder](https://github.com/tonyhieu/csp-anthonys-harem/tree/main/templates), and [control file](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/app.py)
 
@@ -53,7 +57,11 @@ Crud - Create, read, update, and delete; used for database access. [Link to code
 
 Fetch - Receives data using a program.
 
+![Fetch](https://files.slack.com/files-pri/TUDAF53UJ-F0301AW3ZGU/image.png)
+
 Async - Anything that happens in the background of loading that doesn't require user input. Typically used to get data from an API at a different time than the load time of the website. Used with await functions, involves a promise from the receiver to the sender
+
+![Async]()
 
 REST - Representational state transfer, a standard for APIs to follow. RESTful APIs transfer data in a standardized way, typically JSON files, and allow for verification through headers. [Link to RESTful API](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/api/webapi.py)
 
