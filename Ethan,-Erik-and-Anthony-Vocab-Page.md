@@ -25,7 +25,7 @@ Parallel vs. Distributed Computing - Parallel computing is where multiple comput
 
 ![Parallel vs distributed computing](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 
-Protocol - Instructions to do when something happens.
+Protocol - Instructions for computers when trying to communicate. Allows different devices to communicate. Examples would be TCP and IP. 
 
 ![Protocol](https://cdn.kastatic.org/ka-perseus-images/6a0cd3a5b7e709c2f637c959ba98705ad21e4e3c.svg)
 
