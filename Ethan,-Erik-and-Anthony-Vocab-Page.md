@@ -17,7 +17,7 @@ Metadata - Metadata provides more information about other data to make the proce
 
 ![Metadata](https://static.wixstatic.com/media/21a510_d68674efd9d940e78485d7359045f509~mv2.jpg/v1/fill/w_1000,h_618,al_c,q_90,usm_0.66_1.00_0.01/21a510_d68674efd9d940e78485d7359045f509~mv2.jpg)
 
-Computer Networking - Communication between computers; includes internet and direct data transfer. Routing redundancy is important in networking in order to ensure that one computer failure doesn't take down the whole network.
+Computer Networking - Communication between computers; includes internet and direct data transfer. Routing redundancy is important in networking in order to ensure that one computer failure doesn't take down the whole network. Relates to parallel/distributed computing in the sense that computers must communicate and collaborate to accomplish tasks.
 
 ![Computer Networking](https://www.guru99.com/images/1/090719_0446_BasicsofCom1.png)
 
@@ -43,7 +43,7 @@ POST - The POST method requests that a web server accept the entity enclosed in 
 
 API/Library - Application Programming Interface (API) is a procedure of functions in a library, or the place you store the functions, so you can call on them in other parts of your code. [Link to creation of API](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/api/webapi.py) and [link to usage](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/app.py#L120-L125)
 
-Dependencies - When a program requires another program to run/work.
+Dependencies - When a program requires another program to run/work. In python, dependencies are added into files using the "from" and "import" keywords. Dependencies pull from a library of functions and classes to allow programmers to use those classes/functions. Dependencies can be considered a form of abstraction, as you are reusing code into your own project.
 
 ![Dependencies](https://www.prince2.com/blog/wp-content/uploads/2019/05/xproject-dependencies-flowcharts.jpg.pagespeed.ic.NhIr7uedka.jpg)
 
@@ -73,13 +73,13 @@ Methods - A function that is given to an object, typically used to alter attribu
 
 Object - A data structure that can be given methods and attributes, main way of handling data in OOP. Classes and objects can usually be used interchangeably to describe the same thing.
 
-![Obect](https://javatutorial.net/wp-content/uploads/2014/11/class-object-featured-image.png)
+![Object](https://javatutorial.net/wp-content/uploads/2014/11/class-object-featured-image.png)
 
 Procedures/Functions - Code that preforms tasks and usually returns a value after completing its task, repeats whenever called. [Link to example](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/templates/about.html#L73-L85)
 
 Sort - A sort is an algorithm which sorts a list using a distinguishing factor. This could be alphabetical order, greatest to lowest, or something else. [Link to example of selection sort](https://github.com/Altoid0/FRQ-Site/blob/master/src/main/java/com/application/frq/Anthony/Sorts.java#L22-L38)
 
-Search-Linear/Binary - A linear search searches through a list to find a single part of that list. A binary search searches through a list to match your searched component by repeatedly halving the list until the location is narrowed down.
+Search-Linear/Binary - A linear search searches through a list to find a single part of that list. A binary search searches through a list to match your searched component by repeatedly halving the list until the location is narrowed down. Binary search runs in O(log(n)) time while linear search runs in O(n) time, meaning that binary search runs faster (consider the end behavior of log n vs. n).
 
 ![Search-Linear/Binary](https://s3-us-west-2.amazonaws.com/ib-assessment-tests/problem_images/binary_search.gif)
 
