@@ -47,9 +47,7 @@ Dependencies - When a program requires another program to run/work.
 
 ![Dependencies](https://www.prince2.com/blog/wp-content/uploads/2019/05/xproject-dependencies-flowcharts.jpg.pagespeed.ic.NhIr7uedka.jpg)
 
-Import - Imports files from another program to use in another program. EX Flask.
-
-![Import]()
+Import - Imports files from another program to use in another program. EX Flask, used here: [link to usage](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/app.py#L0-L15)
 
 MVC - Model, view, and control. MVC is a way to organize a project; the model of a project includes databases and any backend/algorithmic processes, the view is the frontend and is what is displayed to the user, and the control connects the model to the view, allowing the frontend to access and interact with the backend. [Model folder](https://github.com/tonyhieu/csp-anthonys-harem/tree/main/model), [view (templates) folder](https://github.com/tonyhieu/csp-anthonys-harem/tree/main/templates), and [control file](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/app.py)
 
