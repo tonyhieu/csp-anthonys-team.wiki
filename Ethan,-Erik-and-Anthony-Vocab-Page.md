@@ -53,17 +53,17 @@ MVC - Model, view, and control. MVC is a way to organize a project; the model of
 
 Crud - Create, read, update, and delete; used for database access. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/db.py#L25-L59)
 
-Fetch - Receives data using a program.
+Fetch - Receives data using a program. [Link to code](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/app.py#L43)
 
-![Fetch]()
+Async - Events independent of the main program. They interact but don't rely on each other to run. 
 
-Async - Anything that happens in the background of loading that doesn't require user input. Typically used to get data from an API at a different time than the load time of the website. Used with await functions, involves a promise from the receiver to the sender
-
-![Async]()
+![Async](https://www.baeldung.com/wp-content/uploads/sites/4/2020/07/sync.png)
 
 REST - Representational state transfer, a standard for APIs to follow. RESTful APIs transfer data in a standardized way, typically JSON files, and allow for verification through headers. [Link to RESTful API](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/api/webapi.py)
 
 Object Oriented Programming (OOP) - Object-oriented programming, uses data and code that rely on classes and objects.
+
+![OOP](https://raw.githubusercontent.com/ArjitS1/Raw/master/Student.jpg)
 
 Class - Class is the definition of a set of properties which provides the initial values for the code's behavior. [Creation of a database class](https://github.com/tonyhieu/csp-anthonys-harem/blob/026649638b3ff997fbbbbfad13ba515be4506192/db.py#L14)
 
@@ -73,10 +73,14 @@ Methods - A function that is given to an object, typically used to alter attribu
 
 Object - A data structure that can be given methods and attributes, main way of handling data in OOP. Classes and objects can usually be used interchangeably to describe the same thing.
 
-Procedures/Functions - Code that preforms tasks, repeats whenever called.
+![Obect](https://javatutorial.net/wp-content/uploads/2014/11/class-object-featured-image.png)
+
+Procedures/Functions - Code that preforms tasks and usually returns a value after completing its task, repeats whenever called. [Link to example](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/templates/about.html#L73-L85)
 
 Sort - A sort is an algorithm which sorts a list using a distinguishing factor. This could be alphabetical order, greatest to lowest, or something else. [Link to example of selection sort](https://github.com/Altoid0/FRQ-Site/blob/master/src/main/java/com/application/frq/Anthony/Sorts.java#L22-L38)
 
 Search-Linear/Binary - A linear search searches through a list to find a single part of that list. A binary search searches through a list to match your searched component by repeatedly halving the list until the location is narrowed down.
+
+![Search-Linear/Binary](https://s3-us-west-2.amazonaws.com/ib-assessment-tests/problem_images/binary_search.gif)
 
 Blueprints - A set of files in a Flask application that contains a mini Flask app within it. A blueprint typically consists of a folder with its own template and app.py files, and it can be "registered" in the main Flask file in order to add it to the website. Blueprints are used for organization of pages. [Link to app.py blueprint file](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/anthony/anthony.py)
