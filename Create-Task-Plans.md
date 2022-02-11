@@ -9,6 +9,8 @@ Come up with idea for create task, post it here
 - Anthony: I will create a calculator that will calculate your test scores and give the average. For selection, it will find the lowest test score and drop it. The program will iterate through a list of given scores in order to average it out.
 - Samuel: I will create a music maker that will allow you to create your own little beat, with different instruments and tones. This program will choose selective tones at certain time frames to form the beat that you create.
 
+[Link to Isaac and Samuel's Create Task](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Samuel-and-Isaac-Create-Task-(Spotify-Finder))
+
 ### December 17
 Create pseudocode for create task: outlining functions, logic, and algorithm without actually coding 
 - Example: Tic Tac Toe game pseudocode would include making the board, figuring out a winner, getting input and figuring out where the user wants to place their O/X, etc.
