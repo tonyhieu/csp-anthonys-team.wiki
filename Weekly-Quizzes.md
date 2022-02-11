@@ -2,6 +2,8 @@ Week 9
 
 Samuel
 
+<img width="897" alt="4 3" src="https://user-images.githubusercontent.com/89223557/153659069-2c5e314a-3b58-4fd8-86af-4e1dbb10d8a0.PNG">
+
 Ethan
 
 ![4 3QuizResult](https://user-images.githubusercontent.com/89223558/153658584-baef4857-46b0-4e53-aa26-9fffd14ff37f.png)
