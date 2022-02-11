@@ -15,3 +15,6 @@ Create pseudocode for create task: outlining functions, logic, and algorithm wit
 
 ### January 7
 Have first draft of create task code completed, share with group and review
+
+### Ethan and Erik Create Task Plan
+We will be creating an Anthony themed clicker game that satisfies all of the different requirements of create task. You will be rewarded points for clicking pictures of Anthony. With these points, you will be able to upgrade your clicking power, buy auto Anthony clickers, more pictures of Anthony, and various other upgrades including a possible loot box system. 
