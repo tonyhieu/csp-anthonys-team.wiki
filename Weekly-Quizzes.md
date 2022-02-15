@@ -3,6 +3,8 @@ Week 10: Unit 5 Quizzes
 Anthony
 ![Screen Shot 2022-02-15 at 12 12 28 PM](https://user-images.githubusercontent.com/54915685/154141504-62a8363a-96db-40ed-b0bf-bd4446ad06d4.png)
 
+The question I got wrong in Unit 5.6 was one regarding phishing. I thought that phishing was when you clicked on a link and it installed malicious software onto your device, such as a keylogger. However, I now realize that the CB definition of phishing is when an unauthorized individual prompts others to input sensitive information.
+
 
 Week 9
 
