@@ -11,6 +11,8 @@ Isaac
 Samuel
 ![5 1-5 6](https://user-images.githubusercontent.com/89223557/154617819-a3fc94dc-fa57-4ed6-8fe8-1892a9c13123.JPG)
 
+Ethan
+![image](https://user-images.githubusercontent.com/89223558/154738439-9093b2c5-dcc9-4445-9659-6930eef7e284.png)
 
 
 Week 9
