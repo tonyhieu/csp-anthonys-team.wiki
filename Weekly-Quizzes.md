@@ -8,6 +8,9 @@ The question I got wrong in Unit 5.6 was one regarding phishing. I thought that 
 Isaac
 ![image_2022-02-17_194204](https://user-images.githubusercontent.com/60956151/154613318-8bfb63df-3a27-44cd-8fdc-2fd1d91837bf.png)
 
+Samuel
+![5 1-5 6](https://user-images.githubusercontent.com/89223557/154617819-a3fc94dc-fa57-4ed6-8fe8-1892a9c13123.JPG)
+
 
 
 Week 9
