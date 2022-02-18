@@ -210,10 +210,73 @@ I second-guessed myself and I got the question wrong, I knew I was right the fir
 
 ## Erik Peterson
 ### Score
-![practicemcq](![image](https://user-images.githubusercontent.com/89223490/154635797-e7ec9427-8a32-48d0-8f3f-a47ac55f339e.png))
+![image](https://user-images.githubusercontent.com/89223490/154635797-e7ec9427-8a32-48d0-8f3f-a47ac55f339e.png)
 
 ***
 ### Corrections
+![image](https://user-images.githubusercontent.com/89223490/154636130-7dbd2c31-982d-4734-be22-7f9c2e5e0d9b.png)
+
+I thought analog audio data turned is stored as a sample, but it doesn't when represented digitally.
+
+![image](https://user-images.githubusercontent.com/89223490/154636609-bafc7b4f-bd21-4610-b024-df8a646323fa.png)
+
+I second guessed myself. I knew the Internet determined how packets are routed, but I thought it was a different answer.
+
+![image](https://user-images.githubusercontent.com/89223490/154636831-5281eb4c-34c5-4198-9773-c2659ab9e0ef.png)
+
+I don't know what a heuristic approach is so I took my best guess as it sort of said both algorithms aren't the fastest.
+
+![image](https://user-images.githubusercontent.com/89223490/154637141-7966179f-b521-49a5-a728-4417889e8b28.png)
+
+I knew it was 7 bits but I miscounted somehow.
+
+![image](https://user-images.githubusercontent.com/89223490/154637275-ecff6c83-4d3f-4421-83c9-7644c7a31f51.png)
+
+I didn't read the "greatest potential" part of the question and just answered with what I thought would just be beneficial.
+
+![image](https://user-images.githubusercontent.com/89223490/154637506-feceb976-504c-45a9-a86c-5daac80021d4.png)
+
+I thought crowdsourcing affected multiple users at once so I thought it wouldn't affect just individual users.
+
+![image](https://user-images.githubusercontent.com/89223490/154637759-0883973e-bfbc-409b-be67-782d8323661d.png)
+
+I thought the example using phishing coincided with keylogging, but it doesn't.
+
+![image](https://user-images.githubusercontent.com/89223490/154637897-ec539c64-ae87-40d0-be80-8bb1ae26026d.png)
+
+I forgot what a rouge access point was so I guessed.
+
+![image](https://user-images.githubusercontent.com/89223490/154638037-d70698c9-1359-48d3-bc7c-a670769865d3.png)
+
+I thought all problems had an algorithmic solution or multiple, but it was the opposite where there can be no algorithmic solution.
+
+![image](https://user-images.githubusercontent.com/89223490/154638295-cff3a189-3545-4904-b9f2-72230a4c14ec.png)
+
+I didn't take into account the 2 and thought it just needed to be greater than or equal to the position, but it was the 2 instead.
+
+![image](https://user-images.githubusercontent.com/89223490/154638535-60c1d9fa-1d35-4bcb-a82d-13ad20e9bfd4.png)
+
+I forgot the 1 needed in between "utensils" and "temp" when inserting which I also thought it was "append."
+
+![image](https://user-images.githubusercontent.com/89223490/154638780-da2ab2a2-0cd6-49f5-ac59-9eaee87417ea.png)
+
+I had the processes of S and Q switched so I didn't get the actual optimal solution.
+
+![image](https://user-images.githubusercontent.com/89223490/154639061-e6c26b8b-becf-4673-9cb9-7be227e535fc.png)
+
+I didn't account for the geographic position of the runner even though it would be available to use wherever the user is.
+
+![image](https://user-images.githubusercontent.com/89223490/154639357-795070a4-4a6a-47b1-950a-e7f42779257f.png)
+
+I thought my answer would be beneficial, but I didn't read the "most" in the question.
+
+![image](https://user-images.githubusercontent.com/89223490/154639609-bad0dc48-68d6-4754-b8d8-d3080b724e16.png)
+
+I thought hot and humid evaluated to true, but it was false, meaning nothing would have been displayed.
+
+![image](https://user-images.githubusercontent.com/89223490/154639794-f813b63d-6415-47bc-b6c3-9c07024f2dcd.png)
+
+I thought the specific number of an object in the picture, like a cloud, was a part of the metadata.
 
 *** 
 
