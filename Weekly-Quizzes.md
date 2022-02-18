@@ -14,6 +14,9 @@ Samuel
 Ethan
 ![image](https://user-images.githubusercontent.com/89223558/154738439-9093b2c5-dcc9-4445-9659-6930eef7e284.png)
 
+Erik
+![image](https://user-images.githubusercontent.com/89223490/154738317-77598f46-1687-47af-8f26-6061e07df5f7.png)
+I missed question 2 on 5.2 because I didn't account for the fact that education was a part of the digital divide.
 
 Week 9
 
