@@ -170,3 +170,41 @@ I got A wrong, as hot was true, so the if was run, and the boolean of hot AND hu
 ![67](https://user-images.githubusercontent.com/89223557/154620633-d1d51273-65e0-4f11-969b-cdbade54077e.JPG)
 
 I got B wrong, as I got confused about the range of values under the else statement, and didn't fully understand what they did. The actual answer was A, where under the else statement, the 2 remaining colors were equal, so each got 1/2 a chance each. 
+
+## Ethan Gravin
+### Score
+![image_2022-02-17_211218](https://user-images.githubusercontent.com/89223558/154621737-f7bc60a6-dab8-42a0-b3df-338b4301fa3f.png)
+
+***
+### Corrections
+
+***
+![image](https://user-images.githubusercontent.com/89223558/154621819-66341e60-df12-4d98-851a-9faeab4d8b99.png)
+
+I misunderstood the code and chose the wrong answer, I'm also decently sure I misclicked. 
+
+***
+![image](https://user-images.githubusercontent.com/89223558/154622066-cd44e431-e9cd-4e67-8bf2-c9b5ebf3e1ff.png)
+
+I believed that there were more than one correct answer including the one that I chose, I chose the wrong one of the two that I believed were correct. 
+
+***
+![image](https://user-images.githubusercontent.com/89223558/154622204-39eb3e88-8779-4e1d-b8d6-68ac4b3eed82.png)
+
+I mixed up/forgot about the kind of questions like this, I misread the questions. 
+
+***
+![image](https://user-images.githubusercontent.com/89223558/154622472-e726584d-0f3a-4c0f-9c90-03b68da306c5.png)
+
+I misread the variable names and mixed them up, causing my error. 
+
+***
+![image](https://user-images.githubusercontent.com/89223558/154622838-5631c451-d164-456b-8c3a-feb4863b1157.png)
+
+I had the order wrong and I misread the variables. I misunderstood append and insert. 
+
+***
+![image](https://user-images.githubusercontent.com/89223558/154623106-6101d4e9-ea10-42e8-a3fd-6b5693809719.png)
+
+I second-guessed myself and I got the question wrong, I knew I was right the first time but I changed my answer. 
+
