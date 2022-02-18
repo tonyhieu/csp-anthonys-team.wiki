@@ -5,6 +5,10 @@ Anthony
 
 The question I got wrong in Unit 5.6 was one regarding phishing. I thought that phishing was when you clicked on a link and it installed malicious software onto your device, such as a keylogger. However, I now realize that the CB definition of phishing is when an unauthorized individual prompts others to input sensitive information.
 
+Isaac
+![image_2022-02-17_194204](https://user-images.githubusercontent.com/60956151/154613318-8bfb63df-3a27-44cd-8fdc-2fd1d91837bf.png)
+
+
 
 Week 9
 
