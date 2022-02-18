@@ -30,3 +30,82 @@ I don't know how I messed this one up. Silly mistake lol
 ## Isaac Le
 ### Score
 ![image_2022-02-17_194820](https://user-images.githubusercontent.com/60956151/154613944-f90e6e5e-68c2-4fe6-9af5-446641604480.png)
+
+***
+### Corrections
+![image](https://user-images.githubusercontent.com/60956151/154614320-94096703-29ca-4221-9685-db7785d5806c.png)
+
+I didn't know that keylogging could be used no matter the strength of the password. I thought keylogging got your password by using algorithms and compressed data to guess your password.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154614541-1851b1ee-7327-45fe-b87a-27b1e764b271.png)
+
+I thought that the system would be overloaded and give a negative number because of all the input coming in from different sources all at once.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154614754-66b56e31-458e-45a5-96af-0d5eaeacdba1.png)
+
+I didn't know exactly how Internet works, but now I know that it is an open communication protocol that scales with the amount of users
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154615630-0b14bfcc-8ed2-4a38-922a-26579ce1884a.png)
+
+I don't know how I got this one wrong but you can clearly see that as long as the integer of n is greater than 2 which it is the procedure will return a sum.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154615654-d23c5b83-f7b4-4022-9068-6f485893c599.png)
+
+I don't know why I said it was a single key when it was called a public key that multiple users can use in secure space which is just like public internet.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154615985-8393c6c3-c067-42bc-ac0f-0c0e5dfdca07.png)
+
+Simulations are used to model real world events such as earthquakes tsunami's etc. So the answer should be D where you would need real world input and data which you can't get through a simulation.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154616180-24b06ffa-3ebc-434e-998d-25ae13493e38.png)
+
+I miscounted my bits and shifted everything over right 1 because I accidently counted 2^0 as the first bit.
+
+***
+46. 
+![image](https://user-images.githubusercontent.com/60956151/154616338-edbce975-b1d3-4b39-9fc5-e7a8bf6939bb.png)
+
+I saw the part before the question and thought that the order of the rows in the spreadsheet could not change, but III changed the rows and sorted them into greatest to least so I didn't think it would be included in the systems that work.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154616543-67c7223c-9319-4fc1-8613-ec08bf8420ce.png)
+
+I flipped my OR and AND statement which is why i put C instead of B
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154616715-20d3c9ee-01f9-4e13-a597-4f1f4b278fae.png)
+
+I mixed up count and position thinking position was count and count was position
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154616839-7793038b-7842-41c3-b3f1-762585858a57.png)
+
+I miskicked C instead of B because it doesn't ever say that it tracks the amount of packages or deliveries being made to other people.
+
+***
+55.
+![image](https://user-images.githubusercontent.com/60956151/154616968-7bb2c314-4942-412f-97a9-6e7f2092e9d7.png)
+
+The correct answer switches the back value to the front, however the answer that I chose did not switch the back value to the front.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154617117-dda083e3-f458-4363-89a1-3add1f036740.png)
+
+I didn't really understand the NOT statement, but now I know that the NOT statement gives back the opposite of the input so if TRUE or 1 was input FALSE or 0 would be outputted and vice versa.
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154617369-ddc9a1fd-2658-489a-896c-907cc85123e4.png)
+
+The answer is C over B in this case, because when the list C is inputted into the function you end up with the a list that has no repeating functions while in list B you get outputted with [20, 30, 30]
+
+***
+![image](https://user-images.githubusercontent.com/60956151/154617688-031eba1d-d0ed-4e4f-94b6-60b245ab9a87.png)
+
+Letter B creates the word Bestest instead of Bet which is what is wanted, while Letter C creates the word Bet which is why it is corrected over the letter B.
+
