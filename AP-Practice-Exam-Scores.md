@@ -109,3 +109,64 @@ The answer is C over B in this case, because when the list C is inputted into th
 
 Letter B creates the word Bestest instead of Bet which is what is wanted, while Letter C creates the word Bet which is why it is corrected over the letter B.
 
+## Samuel Wang
+### Score
+![practicemcq](https://user-images.githubusercontent.com/89223557/154618148-ed42632f-a4eb-4d59-a08c-de69a63cbcfa.JPG)
+
+***
+### Corrections
+
+***
+![8](https://user-images.githubusercontent.com/89223557/154618299-17d0a91b-ef78-42ad-8afe-563eedef0094.JPG)
+
+I forgot what redundancy does, now I know it basically ensures that if one connection fails, others can make sure it keeps going.
+
+***
+![19](https://user-images.githubusercontent.com/89223557/154618584-9607a29b-87db-4ce0-980a-8986169ff732.JPG)
+
+I was stuck between B and D for this, as both seemed to take advantage of a vulnerability to get access to a user's password. But the one I chose was apparently about keylogging, so that was incorrect. 
+
+***
+![20](https://user-images.githubusercontent.com/89223557/154618776-813048a9-6913-4cad-9930-10bcbca53de4.JPG)
+
+I got confused reading this one and accidentally switched increasing and decreasing the amount of time it took to send files in my head. The actual answer was the one about limiting the data being exchanged.
+
+***
+![23](https://user-images.githubusercontent.com/89223557/154618998-676a44a7-457b-4714-8559-1b6fc01060f5.JPG)
+
+I thought that the internet required communications to use encryption protocols, as I was thinking about the https stuff. But, the actual answer was that the internet was supposed to be scalable so other users could use the internet.
+
+***
+![25](https://user-images.githubusercontent.com/89223557/154619195-6cdaa02c-e81a-4e63-a7d8-100ab7fbfe35.JPG)
+
+I think I got confused with the j variable in this and had difficulty figuring out what everything did. The actual answer was that the procedure gives the sum of integers from 1 to n because the loop increases j over and over again, so it would go to n.
+
+***
+![27](https://user-images.githubusercontent.com/89223557/154619423-d78eab38-8c01-4ed8-9822-b314a90882c8.JPG)
+
+I didn't see the least likely part, so I just chose one that included bias. The one that didn't have bias was using random people to test the app.
+
+***
+![28](https://user-images.githubusercontent.com/89223557/154619577-eb63f5bd-1ce7-4789-8257-ea359bfc1968.JPG)
+
+This one I just had no idea what to do and where to start so I just guessed. The actual answer to creating an infinite loop was j=5 and k=-5, as this would allow k to go down by 1 every time it looped until k=0.
+
+***
+![38](https://user-images.githubusercontent.com/89223557/154619802-554c866f-29ee-4070-8c46-4fbe1b49f07c.JPG)
+
+Again, I didn't read the LEAST and skipped over it. This led me to choose something that would be good for solving a problem. The actual answer was requiring continuous real-world data, as simulations are good when the real-world event isn't practical in the actual world.
+
+***
+![49](https://user-images.githubusercontent.com/89223557/154620086-89bb8069-55fb-4a6b-8509-89d63add6d2f.JPG)
+
+I thought any problem could be solved algorithmically, but actually, some computers can't as they can't make yes/no responses.
+
+***
+![65](https://user-images.githubusercontent.com/89223557/154620394-5509185d-4cd1-459e-9f5e-9e38892e0ef7.JPG)
+
+I got A wrong, as hot was true, so the if was run, and the boolean of hot AND humid displayed false. The actual answer was B, as hot was true and humid was false, so the OR would display true.
+
+***
+![67](https://user-images.githubusercontent.com/89223557/154620633-d1d51273-65e0-4f11-969b-cdbade54077e.JPG)
+
+I got B wrong, as I got confused about the range of values under the else statement, and didn't fully understand what they did. The actual answer was A, where under the else statement, the 2 remaining colors were equal, so each got 1/2 a chance each. 
