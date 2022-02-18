@@ -206,5 +206,14 @@ I had the order wrong and I misread the variables. I misunderstood append and in
 ***
 ![image](https://user-images.githubusercontent.com/89223558/154623106-6101d4e9-ea10-42e8-a3fd-6b5693809719.png)
 
-I second-guessed myself and I got the question wrong, I knew I was right the first time but I changed my answer. 
+I second-guessed myself and I got the question wrong, I knew I was right the first time but I changed my answer.
+
+## Erik Peterson
+### Score
+![practicemcq](![image](https://user-images.githubusercontent.com/89223490/154635797-e7ec9427-8a32-48d0-8f3f-a47ac55f339e.png))
+
+***
+### Corrections
+
+*** 
 
