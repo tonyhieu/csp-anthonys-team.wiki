@@ -8,3 +8,4 @@ Welcome to the Anthony's Harem wiki! Here, you will find a variety of pages that
 - [Ethan, Erik, Anthony Vocab](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Ethan,-Erik-and-Anthony-Vocab-Page)
 - [Samuel and Isaac Vocab](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Samuel-and-Isaac-Vocab-Page)
 - [Weekly Quizzes](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Weekly-Quizzes)
+- [AP Practice Exam Scores](https://github.com/tonyhieu/csp-anthonys-harem/wiki/AP-Practice-Exam-Scores)
