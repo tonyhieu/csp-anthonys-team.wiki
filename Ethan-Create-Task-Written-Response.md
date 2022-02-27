@@ -6,28 +6,8 @@ ii. My video demonstrates how the game is played. It shows how the photo can be 
 iii. There were several different inputs and outputs shown in the video. First, when the photo is clicked, the player's score is increased by a certain amount depending on the level of click upgrades the player has bought. When the user clicks all of the different upgrades, they gain a score per click or activate an auto clicker. There are also the image switches that switch the current photo depending on which ones have been bought so far. 
 
 **3B**
-i. `const photos = [];`
-    `photos[0] = "catPhoto";`
-
-function buybruhPhoto() {
-        if (e >= 1 && bruhPhoto == 0) {
-            e = e - 1;
-            bruhPhoto++;
-            BRUHH.innerHTML = "You have bought Bruh Anthony!";
-            `photos[2] = bruhPhoto`
-            updac();
-        }
-    }
-
-function buybracesPhoto() {
-        if (e >= 1 && bracesPhoto == 0) {
-            e = e - 1;
-            bracesPhoto++;
-            Braces.innerHTML = "You have bought Braces Anthony!";
-            `photos[1] = bracesPhoto`
-            updac();
-        }
-    }
+i. ![snip1](https://user-images.githubusercontent.com/89223558/155902006-df110cb6-8f3c-43d0-b7fb-69f9b70f729c.png)
+![image_2022-02-27_141124](https://user-images.githubusercontent.com/89223558/155902034-4d098ea4-d913-4ccd-a4e5-8e36ad658677.png)
 
 ii. if (photos[2] == 0 && photos[1] == 1)
 if (photos[2] == 1 && photos[1] == 0)
@@ -41,53 +21,11 @@ v. This list helps me keep track of users' bought images easier. Instead of havi
 
 **3c**
 
-i. function swapAnthonyPhoto() {
-        if (photos[2] == 0 && photos[1] == 1) {
-            if (currentPhoto == 0) {
-                document.getElementById("anthonyphoto").src = "../static/assets/images/bracesanthony.png";
-                currentPhoto++;
-            }
-            if (currentPhoto == 1 && tempPhoto == 1) {
-                document.getElementById("anthonyphoto").src = "../static/assets/images/catanthony.png";
-                currentPhoto--;
-                tempPhoto = -1
-            }
-            tempPhoto++;
-        }
-        if (photos[2] == 1 && photos[1] == 0) {
-            if (currentPhoto == 0) {
-                    document.getElementById("anthonyphoto").src = "../static/assets/images/bruhAnthony.jpg";
-                    currentPhoto++;
-                }
-            if (currentPhoto == 1 && tempPhoto == 1) {
-                document.getElementById("anthonyphoto").src = "../static/assets/images/catanthony.png";
-                currentPhoto--;
-                tempPhoto = -1
-            }
-            tempPhoto++;
-        }
-        if (photos[2] == 1 && photos[1] == 1) {
-            if (currentPhoto == 0) {
-                document.getElementById("anthonyphoto").src = "../static/assets/images/bracesanthony.png";
-                currentPhoto++;
-            }
-            if (currentPhoto == 1 && tempPhoto == 1) {
-                document.getElementById("anthonyphoto").src = "../static/assets/images/bruhAnthony.jpg";
-                currentPhoto++;
-                tempPhoto = -2;
-            }
-            if (currentPhoto == 2 && tempPhoto == -1) {
-                document.getElementById("anthonyphoto").src = "../static/assets/images/catanthony.png";
-                currentPhoto = 0;
-                tempPhoto = -1;
-            }
-            tempPhoto++;
-        }
-    }
+i. ![image_2022-02-27_141205](https://user-images.githubusercontent.com/89223558/155902045-40dd4116-6f05-4b0b-8a61-4630c5e516f8.png)
+![image_2022-02-27_141236](https://user-images.githubusercontent.com/89223558/155902058-ab6d56cd-54f0-4902-8639-9aff6dd67928.png)
+![image_2022-02-27_141308](https://user-images.githubusercontent.com/89223558/155902071-aeb554b1-5b62-4b3f-9f71-f8c6c03ad61f.png)
 
-ii. <button class="box" onclick="swapAnthonyPhoto()" style="position: relative; left:320px; bottom:180px;">
-                <div> Swap Anthony's Photo </div>
-            </button>
+ii. ![image_2022-02-27_141329](https://user-images.githubusercontent.com/89223558/155902080-ba9c38c9-b638-4730-a1ee-9e1caaa21e6e.png)
 
 iii. This procedure detects which addon photos have been purchased and switches between the ones that have been bought. It allows the user to switch back and forth between their owned photos. If the user purchases a photo but doesn't like it or wants to switch to a different photo, they can use this button. 
 
