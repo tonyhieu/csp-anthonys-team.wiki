@@ -19,7 +19,9 @@ https://user-images.githubusercontent.com/60956151/155924084-55305659-67d8-4cb0-
 # Questions
 3a. 
 i. The program is a game where the user inputs guesses to try and determine a randomly generated country. The user can use this to test their ability at guessing countries or find out about countries they never even knew about before.
+
 ii. In the video, different guesses were inputted and for each guess, a new hint was given. When the answer was guessed correctly, the popup told the user that they were correct and told the user how many guesses it took. When the user was incorrect after 5 tries, a popup told the user that they were incorrect and told them the correct answer.
+
 iii. The input of the program by the user is the country they guess. The output is a new hint for each time the user guesses and is incorrect. If the user is correct, the output is a popup that tells the user that they were correct and how many attempts it took. If the user is wrong for 5 tries, the output is a popup telling the user what the actual answer was.
 
 3b.
@@ -247,5 +249,7 @@ ii.  `function guessit()`
     `}`
 
 iii) The name of the list is country
+
 iv) The data in the list is the different names of countries around the world
+
 v) Without this list the program wouldn't run because we wouldn't have the names of the countries that we are trying to guess so there wouldn't be any countries in the game.
