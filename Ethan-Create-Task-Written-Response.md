@@ -1,7 +1,7 @@
 https://user-images.githubusercontent.com/89223558/155940446-3ce60c1d-950e-4764-b9f2-b1c38bc3bb04.mp4
 
 **3A**
-i. The overall purpose of our program is to keep the user entertained. This is a game that we created specifically to have no end and be playable for large amounts of time. 
+i. The overall purpose of our program is to provide a game for each use to play. This is a game that we created specifically to have no end and be playable for large amounts of time. 
 
 ii. My video demonstrates how the game is played. It shows how the photo can be clicked and how the score can be gained. It shows how all of the upgrades work and how the different photos can be switched between. 
 
@@ -46,8 +46,6 @@ Second call: Sets the clickable photo to bracesAnthony and sets currentPhoto to 
 
 
 **Commits**
-
-Erik - [Clicker Game Format](https://github.com/tonyhieu/csp-anthonys-harem/commit/95065c6097cb675682f143442a94676d166d2e44)
 
 Ethan - [New Photos](https://github.com/tonyhieu/csp-anthonys-harem/commit/348e431c9d3cfb0084bd3fa49815ac291cc2415b)
 <br>
