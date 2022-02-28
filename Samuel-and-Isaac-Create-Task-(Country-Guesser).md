@@ -11,3 +11,7 @@ Our create task is a game that will allow the user 5 attempts to guess a country
 The user can test their ability at guessing countries or learn the names of new countries that they'd previously never heard of. 
 # Possible Other Ideas
 We could add facts about the different countries if you guess the correct and if you guess them wrong at the end of each game so you could be learning something new about the different countries that you are guessing. We could also show an outline of the country, so the user can guess based on that.
+
+# Videos
+### Isaac: https://user-images.githubusercontent.com/60956151/155924084-55305659-67d8-4cb0-99a1-2860af7af137.mp4
+### Samuel:
