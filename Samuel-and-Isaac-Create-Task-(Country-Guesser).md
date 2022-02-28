@@ -23,8 +23,8 @@ We could add facts about the different countries if you guess the correct and if
 1iii) The input is the country that you guess, and the output is either the win if you guess the correct country, the game continuing if you don’t guess it right, and a loss if you don’t guess the country in the correct amount of attempts
 *
 
-2i)` 
-var country = new Array(177);
+2i)`  var country = new Array(177);
+
     country[0] = "AFGHANISTAN";
     country[1] = "ALBANIA";
     country[2] = "ALGERIA";
