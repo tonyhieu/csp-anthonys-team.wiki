@@ -202,4 +202,48 @@ We could add facts about the different countries if you guess the correct and if
     country[174] = "ZAIRE";
     country[175] = "ZAMBIA";
     country[176] = "ZIMBABWE"; `
+
+2ii) `  function guessit()
+    {
+        var guess = document.form1.guess1.value;
+        tries++;
+        window.status = "tries : " + tries + " ";
+        switch(tries)
+        {
+            case 1:
+                document.form1.hint.value = "First Hint : The country name starts with " + temp.charAt(0);
+                break;
+
+            case 2:
+                document.form1.hint.value = "Second Hint : The country name ends with " + temp.charAt(temp.length - 1);
+                break;
+
+            case 3:
+                document.form1.hint.value = "Third Hint : The country name has " + temp.length + " characters";
+                break;
+
+            case 4:
+                document.form1.hint.value = "Last Hint : The country is in " + temp2;
+                break;
+
+            default:
+                document.form1.hint.value = "No hints are available";
+        }
+        if(guess.toUpperCase() == temp)
+        {
+            if(window.confirm("Absolutely Right! Yes the country was " + temp + ". This took " + tries + " tries.\nDo you want to play again?"))
+                window.location.reload();
+        }
+        else
+        {
+            if(tries == 5)
+            {
+                if(window.confirm("Sorry ! You've used up your 5 tries. The country was  " + temp + "\nDo you want to play again?"))
+                {
+                    window.location.reload();
+                    document.form1.hint.value = "Enter your guess below and click on Guess!";
+                }
+            }
+        }
+    } `
 ### Samuel:
