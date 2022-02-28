@@ -9,4 +9,4 @@ Welcome to the Anthony's Harem wiki! Here, you will find a variety of pages that
 - [Samuel and Isaac Vocab](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Samuel-and-Isaac-Vocab-Page)
 - [Weekly Quizzes](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Weekly-Quizzes)
 - [AP Practice Exam Scores](https://github.com/tonyhieu/csp-anthonys-harem/wiki/AP-Practice-Exam-Scores)
-- [Ethan's Create Task Written Response](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Ethan-Create-Task-Written-Response)
+- [Ethan's Create Task Written Response](https://github.com/tonyhieu/csp-anthonys-harem/wiki/Ethan-and-Erik-Create-Task-Written-Response)
