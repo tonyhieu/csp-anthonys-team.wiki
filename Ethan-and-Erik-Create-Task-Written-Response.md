@@ -48,3 +48,6 @@ Second call: Sets the clickable photo to bracesAnthony and sets currentPhoto to 
 **Commits**
 
 Erik - [Clicker Game Format](https://github.com/tonyhieu/csp-anthonys-harem/commit/95065c6097cb675682f143442a94676d166d2e44)
+
+Ethan - [New Photos](https://github.com/tonyhieu/csp-anthonys-harem/commit/348e431c9d3cfb0084bd3fa49815ac291cc2415b)
+[Switch between photos](https://github.com/tonyhieu/csp-anthonys-harem/commit/90ae85a14fcbda4aa03ff83085912de634897669)
