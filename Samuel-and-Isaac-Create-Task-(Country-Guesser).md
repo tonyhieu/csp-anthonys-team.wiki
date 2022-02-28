@@ -253,3 +253,77 @@ iii) The name of the list is country
 iv) The data in the list is the different names of countries around the world
 
 v) Without this list the program wouldn't run because we wouldn't have the names of the countries that we are trying to guess so there wouldn't be any countries in the game.
+
+3c.
+i)    ` var sr = Math.floor(Math.random() * 177);`
+    `var temp = country[sr];`
+    `var temp2 = continent[sr];`
+    `var tries = 0;`
+
+    `function guessit()`
+    `{`
+        `var guess = document.form1.guess1.value;`
+        `tries++;`
+        `window.status = "tries : " + tries + " ";`
+        `switch(tries)`
+        `{`
+            `case 1:`
+                `document.form1.hint.value = "First Hint : The country name starts with " + temp.charAt(0);`
+                `break;`
+
+            `case 2:`
+                `document.form1.hint.value = "Second Hint : The country name ends with " + temp.charAt(temp.length - 1);`
+                `break;`
+
+            `case 3:`
+                `document.form1.hint.value = "Third Hint : The country name has " + temp.length + " characters";`
+                `break;`
+
+            `case 4:`
+                `document.form1.hint.value = "Last Hint : The country is in " + temp2;`
+                `break;`
+
+            `default:`
+                `document.form1.hint.value = "No hints are available";`
+        `}`
+        `if(guess.toUpperCase() == temp)`
+        `{`
+            `if(window.confirm("Absolutely Right! Yes the country was " + temp + ". This took " + tries + " tries.\nDo you want to play again?"))`
+                `window.location.reload();`
+        `}`
+        `else`
+        `{`
+            `if(tries == 5)`
+            `{`
+                `if(window.confirm("Sorry ! You've used up your 5 tries. The country was  " + temp + "\nDo you want to play again?"))`
+                `{`
+                    `window.location.reload();`
+                    `document.form1.hint.value = "Enter your guess below and click on Guess!";`
+                `}`
+            `}`
+        `}`
+    `}`
+
+ii)             ` <input type=button  class=td2 value=Guess! onClick=guessit()`
+                   `title="Click here to get a hint or check your guess.">`
+
+iii) This procedure obtains and stores the correct country as the answer and gives the user 5 attempts to guess with a hint after each wrong attempt. It also tells the user if they have won or if they have lost at the end.
+
+iv)  The procedure take a random country out of the list of countries and stores it as the correct answer. You are then given 5 attempts to guess a country and after each attempt you give the player a hint. If the user guesses the correct answer in the set amount of tries, then a message will pop up saying that the user has won and ask if they want to play again. If the user can't get the correct answer in the set amount of tries, then a message will pop up saying that the user has lost, giving them the correct country, and asking if they want to play again.
+
+3d.
+
+i) 
+First Call: Calls to the procedure guessit so that the user can get whether or not they got their guess correct or wrong and displaying the correct messages or giving the correct hints.
+
+Second Call: Calls to the procedure new game so that the user can start a new game if they want obtaining a new country as the right country and starting the game all over again.
+
+ii)
+First Call: If the guess is correct, wrong, and how many attempts there have been so far in the game
+
+Second Call: Determine if the user clicked yes or no to restart the game
+
+iii)
+First Call: If the guess is correct, a win message will display to the user and ask if they want a new game. If the guess is wrong and the number of attempts is less than 5 then a hint will appear. If the guess is wrong and the number of attempts is 5 and over then the game will tell the user the country and will ask if they want to play a new game.
+
+Second Call: If the user clicked yes the guessit function will run again giving the user a new country that they can guess for. If they user clicked no then the guessit function will not run again and the user will stay on the same country and page that they are currently on.
