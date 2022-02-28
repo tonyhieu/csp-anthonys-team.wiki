@@ -31,7 +31,7 @@ ii. ![image_2022-02-27_141329](https://user-images.githubusercontent.com/8922355
 
 iii. This procedure detects which addon photos have been purchased and switches between the ones that have been bought. It allows the user to switch back and forth between their owned photos. If the user purchases a photo but doesn't like it or wants to switch to a different photo, they can use this button. 
 
-iv. 3 different if statements for having one image or having them both. Use the array that keeps track of the photos to create the logic gate if statements. Have currentPhoto start at 0 and tempPhoto start at 0, when it switches to the other photo, add a currentPhoto and after the if statements but still in the 3 main if statements, add one to tempPhoto. Have the second switch detect if tempPhoto equals 1 as well to not instantly switch between the two. The part with both 2 photos bought will be more complicated, when it switches to the second photo, set tempPhoto to -2 so that it will get one added at the end and have the third switch detect tempPhoto = -1 so that it doesn't get confused and instantly switch back and forth or switch to the wrong photo. For all of the if statements, have document.getElementById using the id for the clickable photo and switch the .src to the location of the image within the files. 
+iv. 3 different if statements for having one image or having them both. Use the array that keeps track of the photos to create the logic gate if statements. Have currentPhoto start at 0 and tempPhoto start at 0, when it switches to the other photo, add a currentPhoto and after the if statements but still in the 3 main if statements, add one to tempPhoto. Have the second switch detect if tempPhoto equals 1 as well to not instantly switch between the two. The part with both 2 photos bought will be more complicated, when it switches to the second photo, set tempPhoto to -2 so that it will get one added at the end and have the third switch detect tempPhoto = -1 so that it doesn't get confused and instantly switch back and forth or switch to the wrong photo. For all of the if statements, have document.getElementById using the id for the clickable photo and switch the .src to the location of the image within the files. [Clicker Game Format](https://github.com/tonyhieu/csp-anthonys-harem/commit/95065c6097cb675682f143442a94676d166d2e44)
 
 **3d**
 
@@ -43,3 +43,8 @@ Second call: To activate the last if statement, the if statement uses an AND sta
 
 iii. First call: Sets the clickable photo to bracesAnthony and sets the currentPhoto variable to 1 and tempPhoto to 1. When clicked for a second time, it sets the photo back to catAnthony and sets currentPhoto back to 0 and tempPhoto back to 0. 
 Second call: Sets the clickable photo to bracesAnthony and sets currentPhoto to 1 and tempPhoto to 1. When clicked for a second time, it sets the photo to bruhAnthony, sets currentPhoto to 2, and tempPhoto to -1. On the third click, it resets the image to catAnthony, sets the currentPhoto back to 0 and tempPhoto back to 0. 
+
+
+**Commits**
+
+Erik - [Clicker Game Format](https://github.com/tonyhieu/csp-anthonys-harem/commit/95065c6097cb675682f143442a94676d166d2e44)
