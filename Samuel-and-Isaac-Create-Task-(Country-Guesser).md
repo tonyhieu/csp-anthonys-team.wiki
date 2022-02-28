@@ -253,9 +253,9 @@ ii.  `function guessit()`
 
 iii) The name of the list is country
 
-iv) The data in the list is the different names of countries around the world
+iv) The data in the list is the different names of countries around the world, which are represented by country[number].
 
-v) Without this list the program wouldn't run because we wouldn't have the names of the countries that we are trying to guess so there wouldn't be any countries in the game.
+v) Without this list the program wouldn't run because we wouldn't have the names of the countries that we are trying to guess so there wouldn't be any countries in the game. Also, by doing a list of country[number] to represent each country, we are able to easily randomize it and select a country as what the user has to guess.
 
 3c.
 i)    ` var sr = Math.floor(Math.random() * 177);`
