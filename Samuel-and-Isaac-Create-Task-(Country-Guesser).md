@@ -20,6 +20,8 @@ Samuel: https://drive.google.com/file/d/1ZMjqZrGbqcSZz2sArd5uVDlmk1HByVBJ/view?u
 [file](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/create_task/templates/countryguesser.html)
 
 # Questions
+
+### Isaac
 3a. 
 i. The program is a game where the user inputs guesses to try and determine a randomly generated country. The user can use this to test their ability at guessing countries or find out about countries they never even knew about before.
 
