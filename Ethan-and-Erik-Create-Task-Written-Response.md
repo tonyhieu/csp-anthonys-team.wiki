@@ -1,3 +1,5 @@
+https://user-images.githubusercontent.com/89223558/155940446-3ce60c1d-950e-4764-b9f2-b1c38bc3bb04.mp4
+
 **3A**
 i. The overall purpose of our program is to keep the user entertained. This is a game that we created specifically to have no end and be playable for large amounts of time. 
 
