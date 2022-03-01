@@ -42,3 +42,7 @@ Second call: If the mega anthony clicker is started, then it sets the click rate
 **Commits**
 
 Erik - [Clicker Game Format](https://github.com/tonyhieu/csp-anthonys-harem/commit/95065c6097cb675682f143442a94676d166d2e44)
+
+**Video**
+
+[Erik Create Task](https://www.loom.com/share/705d53e4c2644b68ace1887edd9855fa)
