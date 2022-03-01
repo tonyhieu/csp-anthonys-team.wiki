@@ -26,11 +26,11 @@ Samuel: https://drive.google.com/file/d/1ZMjqZrGbqcSZz2sArd5uVDlmk1HByVBJ/view?u
 
 # Questions
 3a. 
-i. The program is a country guesser game where the user inputs guesses to find what the random country is. This can be a fund game that users use to see how well they can guess countries or something users can play when bored.
+i. The program is a country guesser game where the user inputs guesses to find what the random country is. This can be a fun game that users use to see how well they can guess countries or something users can play when bored.
 
-ii. DDDIn the video, different guesses were inputted and for each guess, a new hint was given. When the answer was guessed correctly, the popup told the user that they were correct and told the user how many guesses it took. When the user was incorrect after 5 tries, a popup told the user that they were incorrect and told them the correct answer.
+ii. In my video, for the first country, different guesses were inputted into the guess box, and a new hint was provided for each incorrect guess. When the answer was correctly guessed, a popup told me that I had correctly guessed the country and that it took me 5 tries. For the second country, I guessed the incorrect answer 5 times and a popup told me that I had not gotten the right answer and told me the right answer was actually Brunei.
 
-iii. The input of the program by the user is the country they guess. The output is a new hint for each time the user guesses and is incorrect. If the user is correct, the output is a popup that tells the user that they were correct and how many attempts it took. If the user is wrong for 5 tries, the output is a popup telling the user what the actual answer was.
+iii. The user's input in this program is the country they guess. The output, if the user is incorrect, is a newly generated hint. If the user is correct, the output is a popup telling the user that they were correct and that it took however many tries. If the user is incorrect 5 times, the output is that the user is incorrect and the actual answer. 
 
 3b.
 i. `var country = new Array(177);`
@@ -256,11 +256,11 @@ ii.  `function guessit()`
         `}`
     `}`
 
-iii) The name of the list is country
+iii) The name of this list is country.
 
-iv) The data in the list is the different names of countries around the world, which are represented by country[number].
+iv) The data in the list is the different names of the countries in the world, which are represented by country[number].
 
-v) Without this list the program wouldn't run because we wouldn't have the names of the countries that we are trying to guess so there wouldn't be any countries in the game. Also, by doing a list of country[number] to represent each country, we are able to easily randomize it and select a country as what the user has to guess.
+v) The program requires this list for the names of the countries that are being guessed by the user. Without this, there wouldn't be any countries in the game and the user would be guessing for nothing. The country[number] is used to represent the country names, which allows easy randomizing of countries and to select a country for the hints.
 
 3c.
 i)    ` var sr = Math.floor(Math.random() * 177);`
@@ -315,23 +315,21 @@ i)    ` var sr = Math.floor(Math.random() * 177);`
 ii)             ` <input type=button  class=td2 value=Guess! onClick=guessit()`
                    `title="Click here to get a hint or check your guess.">`
 
-iii) This procedure obtains and stores the correct country as the answer and gives the user 5 attempts to guess with a hint after each wrong attempt. It also tells the user if they have won or if they have lost at the end.
+iii) This procedure from when the user clicks the new game button or goes to our page, a country is taken and stored as temp, which will be used as the correct answer. Then the user will have 5 tries to try and guess this random country, with a hint following each incorrect guess, which can be seen with each "case". If the answer is correct, a popup will show the user that they were correct and tell them how many guesses it took. If after 5 attempts, the answer is still not gotten by the user, then a popup will tell the user that they were incorrect and tell them the real answer.
 
-iv)  The procedure take a random country out of the list of countries and stores it as the correct answer. You are then given 5 attempts to guess a country and after each attempt you give the player a hint. If the user guesses the correct answer in the set amount of tries, then a message will pop up saying that the user has won and ask if they want to play again. If the user can't get the correct answer in the set amount of tries, then a message will pop up saying that the user has lost, giving them the correct country, and asking if they want to play again.
+iv)  This procedure will randomly take a country from our array and store it as temp. The user will then have to guess what temp is within 5 guesses. After each guess, a hint is provided. The first hint is one that tells the user the first letter of the country, the second hint tells the user the last letter of the country, the third hint tells the user the number of letters in the country name, and the last hint tells the user what continent the country is in. If the answer is guessed correctly, then a popup shows up that tells the user how many attempts it took. When still incorrect after 5 tries, a popup tells the user that they were incorrect and will also tell them the correct answer. The popups for both scenarios will allow the user to restart the game. 
 
 3d.
 
 i) 
-First Call: Calls to the procedure guessit so that the user can get whether or not they got their guess correct or wrong and displaying the correct messages or giving the correct hints.
+First Call: Calls to the procedure new game so that the user can start a new game if they want, which will get a new country as the correct country, saving it as temp and start the game all over again. This can happen when the user clicks the new game button or when the user first loads into the page.
 
-Second Call: Calls to the procedure new game so that the user can start a new game if they want obtaining a new country as the right country and starting the game all over again.
-
+Second Call: When the user enters a guess, the procedure guessit is called, which will either give a hint for an incorrect answer, a popup telling the user they were correct for a correct answer, or a popup telling the user that they were incorrect for 5 incorrect guesses.
 ii)
-First Call: If the guess is correct, wrong, and how many attempts there have been so far in the game
+First Call: If the user clicked the new game button on the page or the new game button in the popup, which will decide to start a new game or not.
 
-Second Call: Determine if the user clicked yes or no to restart the game
-
+Second Call: If the guess is correct, incorrect, and the number of attempts the user has taken, will determine if a hint is given, or the type of popup shown to the user.
 iii)
-First Call: If the guess is correct, a win message will display to the user and ask if they want a new game. If the guess is wrong and the number of attempts is less than 5 then a hint will appear. If the guess is wrong and the number of attempts is 5 and over then the game will tell the user the country and will ask if they want to play a new game.
+First Call: If the user clicked ok for new game in the popup, the page will reload and a new country will be saved as temp for the user to guess. If the clicks cancel in the popup, no page reload will happen and no new country will be saved as temp. The user will then go back to the page.
 
-Second Call: If the user clicked yes the guessit function will run again giving the user a new country that they can guess for. If they user clicked no then the guessit function will not run again and the user will stay on the same country and page that they are currently on.
+Second Call: If the user inputs the correct guess, a popup indicating that the user is correct will show, telling them that they were correct and telling them the number of attempts it took them. It will also give the user an option to play again. If the guess is incorrect and hasn't reached 5 incorrect guesses yet, then the user will be given another hint. If the number of attempts has reached 5 and the user still hasn't correctly guessed the country, a popup will tell the user that they were incorrect, while telling them the correct answer and that they can play again.
