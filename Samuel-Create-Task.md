@@ -21,8 +21,10 @@ We can show a picture taken inside of the country as an initial hint. We can als
 # Video
 Samuel: https://drive.google.com/file/d/1ZMjqZrGbqcSZz2sArd5uVDlmk1HByVBJ/view?usp=sharing
 
-# Final Code
+# Final Code/Commits
 [file](https://github.com/tonyhieu/csp-anthonys-harem/blob/main/create_task/templates/countryguesser.html)
+
+Commits: [css, fixing buttons](https://github.com/tonyhieu/csp-anthonys-harem/commit/f70a00221964231ef5eafd11b6b45d4d8cec4eb3), [allow user to see how many guesses they took](https://github.com/tonyhieu/csp-anthonys-harem/commit/08e16d31c52b19c7b54f4670423ce9502ca8312f), [continent hint](https://github.com/tonyhieu/csp-anthonys-harem/commit/8f4b98b951a7b89e27096d79d268e60eb3d61baf)
 
 # Questions
 3a. 
